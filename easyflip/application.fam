@@ -1,0 +1,13 @@
+App(
+    appid="easyflip",
+    name="EasyFlip",
+    apptype=FlipperAppType.EXTERNAL,
+    entry_point="easyflip_app",
+    requires=["gui", "storage", "notification"],
+    stack_size=4 * 1024,
+    fap_icon="easyflip_10px.png",
+    fap_category="Tools",
+    fap_author="theodorismmmm",
+    fap_version="1.0",
+    fap_description="Beginner-friendly safe Flipper Zero guides and utilities",
+)
